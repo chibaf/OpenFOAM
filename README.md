@@ -14,3 +14,6 @@ https://www.openfoam.com/current-release
 
 OpenFOAM | Free CFD Software | The OpenFOAM Foundation
 https://openfoam.org
+
+Getting the best OpenFOAM Performance on AWS | AWS HPC Blog
+https://aws.amazon.com/blogs/hpc/getting-the-best-openfoam-performance-on-aws/
