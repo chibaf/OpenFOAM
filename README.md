@@ -17,3 +17,9 @@ https://openfoam.org
 
 Getting the best OpenFOAM Performance on AWS | AWS HPC Blog
 https://aws.amazon.com/blogs/hpc/getting-the-best-openfoam-performance-on-aws/
+
+FreeCAD: Your own 3D parametric modeler
+https://www.freecad.org
+
+FreeCAD/FreeCAD: Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
+https://github.com/FreeCAD/FreeCAD
